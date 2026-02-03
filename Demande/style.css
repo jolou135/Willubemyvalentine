@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Nunito', sans-serif;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255,182,193,0.5), transparent 35%),
+    radial-gradient(circle at 80% 85%, rgba(255,105,180,0.4), transparent 40%),
+    #fff5f8;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 24px 18px 40px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.6rem;
+  color: #4b1f2a;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 18px 35px rgba(232, 74, 111, 0.25);
+}
+
+.main-photo {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  max-height: 260px;
+}
+
+.caption {
+  margin: 12px 0 16px;
+  color: #e87b97;
+  font-weight: 600;
+}
+
+.gallery {
+  display: flex;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  height: 130px;
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+button {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 1rem;
+  border: none;
+}
+
+.yes {
+  background: #e84a6f;
+  color: white;
+  font-weight: 700;
+}
+
+.no {
+  background: white;
+  border: 2px solid #c48a96;
+  color: #6b3a45;
+}
+
+/* 💻 Desktop bonus */
+@media (min-width: 768px) {
+  h1 { font-size: 3rem; }
+  .main-photo { max-height: 320px; }
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  max-width: 320px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.modal-content h2 {
+  color: #e84a6f;
+  font-size: 2.2rem;
+}
+
+.close {
+  position: absolute;
+  right: 18px;
+  top: 10px;
+  font-size: 28px;
+  cursor: pointer;
+}
+}

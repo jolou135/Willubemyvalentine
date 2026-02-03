@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ma Valentine 💕</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<main class="app">
+
+  <h1>Veux-tu être de nouveau ma valentine ?</h1>
+
+  <!-- 💌 CARTE PRINCIPALE -->
+  <section class="card">
+
+    <!-- 📸 IMAGE PRINCIPALE -->
+    <!-- Remplace images/photo1.jpg par ta photo -->
+    <img src="images/photo1.jpg" alt="Nous deux" class="main-photo">
+
+    <p class="caption">Pour continuer à me rendre heureux 💞</p>
+
+    <!-- 📸 MINI GALERIE -->
+    <div class="gallery">
+      <img src="images/photo2.jpg" alt="Souvenir 1">
+    </div>
+
+  </section>
+
+  <!-- 💘 BOUTONS -->
+  <div class="buttons">
+    <button class="yes">💖 OUI</button>
+    <button class="no">NON</button>
+  </div>
+
+</main>
+
+<!-- 💖 MODAL OUI -->
+<div class="modal" id="modal-yes">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>💖 OUI 💖</h2>
+    <img src="images/oui.jpg" alt="Oui" />
+    <p>Je m'appelle pas Valentin mais maintenant j'ai la plus belle des valentines</p>
+  </div>
+</div>
+
+<!-- 💔 MODAL NON -->
+<div class="modal" id="modal-no">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Comment ça NON ?!?! 😢</h2>
+    <img src="images/non.jpg" alt="Non" />
+    <p>Je te laisse une seconde chance, choisis bien...</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
